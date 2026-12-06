@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration | Smart Campus Events Portal - Amity University Dubai</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">SC</span>
+        <span class="brand-text">
+          <span class="brand-title">Smart Campus Events</span>
+          <span class="brand-sub">Amity University Dubai</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle">Menu</button>
+
+      <nav class="primary-nav" id="primary-nav">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="events.html">Events</a></li>
+          <li><a class="nav-link nav-link-active" href="register.html">Register</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Page Banner -->
+    <section class="page-banner">
+      <div class="container">
+        <p class="breadcrumb">
+          <a href="index.html">Home</a> / <span>Registration</span>
+        </p>
+        <h1 class="page-banner-title">Student Event Registration</h1>
+        <p class="page-banner-desc">
+          Reserve your seat for any upcoming Amity University Dubai event. All registrations are validated and stored locally for instant confirmation.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 2: Registration Form and Saved Registrations -->
+    <section class="content-section">
+      <div class="container register-layout">
+        <div class="card-panel form-panel">
+          <h2 class="panel-title">Participant Details</h2>
+          <p class="panel-subtitle">Fields marked with <span class="required-mark">*</span> are required.</p>
+
+          <div class="alert alert-success hidden" id="registration-success">
+            <strong class="alert-title">Registration Confirmed!</strong>
+            <span id="success-message-text"></span>
+          </div>
+
+          <div class="alert alert-error hidden" id="registration-error">
+            <strong class="alert-title">Unable to Submit</strong>
+            <span id="error-message-text"></span>
+          </div>
+
+          <form id="registration-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="fullName">Full Name <span class="required-mark">*</span></label>
+                <input type="text" id="fullName" name="fullName" class="form-control" placeholder="e.g., Ayesha Al Mansoori" required>
+                <span class="field-error" id="fullName-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="studentId">Student ID <span class="required-mark">*</span></label>
+                <input type="text" id="studentId" name="studentId" class="form-control" placeholder="e.g., AUID2024015" required>
+                <span class="field-hint">6-14 letters or numbers</span>
+                <span class="field-error" id="studentId-error"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="universityEmail">University Email <span class="required-mark">*</span></label>
+                <input type="email" id="universityEmail" name="universityEmail" class="form-control" placeholder="e.g., ayesha@amitydubai.ae" required>
+                <span class="field-error" id="universityEmail-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contactNumber">Contact Number <span class="required-mark">*</span></label>
+                <input type="tel" id="contactNumber" name="contactNumber" class="form-control" placeholder="e.g., +971 50 123 4567" required>
+                <span class="field-error" id="contactNumber-error"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="eventSelect">Event Selection <span class="required-mark">*</span></label>
+              <select id="eventSelect" name="eventSelect" class="form-control" required>
+                <option value="">-- Select a Campus Event --</option>
+                <option value="ai-summit">AI &amp; Future Tech Summit 2026 (14 Dec 2026)</option>
+                <option value="robotics-cup">Autonomous Robotics &amp; Engineering Cup (17 Dec 2026)</option>
+                <option value="career-expo">Dubai Tech &amp; Graduate Career Expo (21 Dec 2026)</option>
+                <option value="cultural-fest">Global Cultural Night &amp; Arts Festival (08 Jan 2027)</option>
+                <option value="sustainability-forum">Green Campus &amp; Sustainability Workshop (12 Jan 2027)</option>
+                <option value="esports-cup">Inter-University Esports &amp; Game Dev Cup (16 Jan 2027)</option>
+              </select>
+              <span class="field-error" id="eventSelect-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="studyProgram">Study Program <span class="required-mark">*</span></label>
+              <select id="studyProgram" name="studyProgram" class="form-control" required>
+                <option value="">-- Select Your Study Program --</option>
+                <option value="BS Information Technology">BS Information Technology</option>
+                <option value="BTech Computer Science &amp; Engineering">BTech Computer Science &amp; Engineering</option>
+                <option value="BSc Artificial Intelligence">BSc Artificial Intelligence</option>
+                <option value="BBA Business Administration">BBA Business Administration</option>
+                <option value="BSc Aerospace &amp; Mechanical Engineering">BSc Aerospace &amp; Mechanical Engineering</option>
+                <option value="BA Journalism &amp; Mass Communication">BA Journalism &amp; Mass Communication</option>
+                <option value="MBA">MBA</option>
+              </select>
+              <span class="field-error" id="studyProgram-error"></span>
+            </div>
+
+            <div class="form-group">
+              <div class="checkbox-row">
+                <input type="checkbox" id="termsAccepted" name="termsAccepted" required>
+                <label for="termsAccepted">
+                  I confirm that my student details are accurate and agree to abide by Amity University Dubai's campus event guidelines and attendance code of conduct.
+                </label>
+              </div>
+              <span class="field-error" id="termsAccepted-error"></span>
+            </div>
+
+            <div class="button-row">
+              <button type="submit" class="btn btn-primary">Submit Registration</button>
+              <button type="reset" class="btn btn-outline">Reset Form</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="card-panel saved-panel">
+          <div class="saved-header">
+            <h2 class="panel-title">Saved Registrations</h2>
+            <span class="count-badge" id="saved-count">0</span>
+          </div>
+          <p class="panel-subtitle">
+            Registrations saved in your browser's LocalStorage persist even if you refresh this page.
+          </p>
+
+          <div class="saved-empty" id="saved-registrations-empty">
+            No registrations saved yet. Submit the form to see your confirmation appear here.
+          </div>
+
+          <ul class="saved-list" id="saved-registrations-list"></ul>
+
+          <div class="saved-footer-actions">
+            <button type="button" class="btn btn-danger hidden" id="clear-registrations-btn">
+              Clear All Demo Records
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3 class="footer-heading">Smart Campus Events</h3>
+          <p class="footer-desc">
+            Centralised campus events discovery and student registration platform developed for ITEC 220 - Web Technologies and Applications at Amity University Dubai.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Portal Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Campus Events</a></li>
+            <li><a href="register.html">Student Registration</a></li>
+            <li><a href="about.html">About the Portal</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Categories</h3>
+          <ul class="footer-links">
+            <li><a href="events.html?category=Tech%20%26%20AI">Tech &amp; AI</a></li>
+            <li><a href="events.html?category=Workshop">Workshops</a></li>
+            <li><a href="events.html?category=Competition">Competitions</a></li>
+            <li><a href="events.html?category=Cultural">Cultural &amp; Career</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Campus Desk</h3>
+          <ul class="footer-links">
+            <li>Dubai International Academic City</li>
+            <li>Student Affairs &amp; Events Office</li>
+            <li><a href="mailto:events@amitydubai.ae">events@amitydubai.ae</a></li>
+            <li>Sun - Thu: 9:00 AM - 5:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Smart Campus Events Portal &bull; Amity University Dubai</span>
+        <span>ITEC 220 Group Assignment</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

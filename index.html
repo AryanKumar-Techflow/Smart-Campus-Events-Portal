@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Smart Campus Events Portal - Amity University Dubai</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">SC</span>
+        <span class="brand-text">
+          <span class="brand-title">Smart Campus Events</span>
+          <span class="brand-sub">Amity University Dubai</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle">Menu</button>
+
+      <nav class="primary-nav" id="primary-nav">
+        <ul class="nav-list">
+          <li><a class="nav-link nav-link-active" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="events.html">Events</a></li>
+          <li><a class="nav-link" href="register.html">Register</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Hero Banner -->
+    <section class="hero">
+      <div class="container two-col">
+        <div class="hero-content">
+          <p class="hero-tag">Centralised Campus Hub &bull; Fall/Winter 2026-27</p>
+          <h1 class="hero-title">Discover and Join Every Smart Campus Experience</h1>
+          <p class="hero-description">
+            One official portal for Amity University Dubai students to explore workshops, technology summits, competitions, career expos, and cultural nights with instant online registration.
+          </p>
+          <div class="button-row">
+            <a class="btn btn-primary" href="events.html">Explore Campus Events</a>
+            <a class="btn btn-secondary" href="register.html">Quick Student Registration</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong class="stat-value">6+</strong>
+              <span class="stat-label">Curated Campus Events</span>
+            </div>
+            <div class="stat-item">
+              <strong class="stat-value">5</strong>
+              <span class="stat-label">Activity Categories</span>
+            </div>
+            <div class="stat-item">
+              <strong class="stat-value">Instant</strong>
+              <span class="stat-label">Seat Confirmation</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img src="assets/images/hero-campus.jpg" alt="Students collaborating at Amity University Dubai campus" width="1280" height="800">
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Upcoming Events Preview and Category Links -->
+    <section class="content-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Upcoming Campus Events</h2>
+            <p class="section-subtitle">
+              Preview our next flagship academic, technical, and career events happening across campus.
+            </p>
+          </div>
+          <a class="btn btn-outline" href="events.html">View All 6 Events</a>
+        </div>
+
+        <div class="events-grid">
+          <div class="event-card">
+            <img class="event-img" src="assets/images/event-ai-summit.jpg" alt="Students attending the AI and Future Tech Summit" width="640" height="360">
+            <div class="event-card-body">
+              <span class="event-badge">Tech &amp; AI</span>
+              <p class="event-date">14 Dec 2026 &bull; 10:00 AM</p>
+              <h3 class="event-card-title">AI &amp; Future Tech Summit 2026</h3>
+              <p class="event-card-desc">
+                Keynotes, live generative AI demos, and student project showcases with UAE technology leaders.
+              </p>
+              <p class="event-venue"><strong>Venue:</strong> Main Auditorium, Block A</p>
+              <div class="event-card-footer">
+                <span class="event-seats">42 / 250 seats left</span>
+                <a class="btn btn-primary btn-sm" href="register.html?event=ai-summit">Register Now</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="event-card">
+            <img class="event-img" src="assets/images/event-robotics-cup.svg" alt="Autonomous robotics rover challenge illustration" width="640" height="360">
+            <div class="event-card-body">
+              <span class="event-badge">Competition</span>
+              <p class="event-date">17 Dec 2026 &bull; 9:30 AM</p>
+              <h3 class="event-card-title">Autonomous Robotics &amp; Engineering Cup</h3>
+              <p class="event-card-desc">
+                Inter-departmental autonomous rover navigation and sensor-fusion challenge for IT and engineering teams.
+              </p>
+              <p class="event-venue"><strong>Venue:</strong> Robotics Lab, Block B</p>
+              <div class="event-card-footer">
+                <span class="event-seats">18 teams registered</span>
+                <a class="btn btn-primary btn-sm" href="register.html?event=robotics-cup">Register Now</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="event-card">
+            <img class="event-img" src="assets/images/event-career-expo.jpg" alt="Students networking at the Dubai Tech and Graduate Career Expo" width="640" height="360">
+            <div class="event-card-body">
+              <span class="event-badge">Career</span>
+              <p class="event-date">21 Dec 2026 &bull; 11:00 AM</p>
+              <h3 class="event-card-title">Dubai Tech &amp; Graduate Career Expo</h3>
+              <p class="event-card-desc">
+                Connect with 35+ UAE employers, join on-site CV clinics, and explore summer internship tracks.
+              </p>
+              <p class="event-venue"><strong>Venue:</strong> University Atrium &amp; Hub</p>
+              <div class="event-card-footer">
+                <span class="event-seats">85 / 300 seats left</span>
+                <a class="btn btn-primary btn-sm" href="register.html?event=career-expo">Register Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="quick-links-bar">
+          <div class="quick-links-text">
+            <h3>Browse by Category</h3>
+            <p>Jump straight to events that match your interests or reserve your seat now.</p>
+          </div>
+          <div class="button-row">
+            <a class="btn btn-outline btn-sm" href="events.html?category=Tech%20%26%20AI">Tech &amp; AI</a>
+            <a class="btn btn-outline btn-sm" href="events.html?category=Workshop">Workshops</a>
+            <a class="btn btn-outline btn-sm" href="events.html?category=Competition">Competitions</a>
+            <a class="btn btn-outline btn-sm" href="events.html?category=Cultural">Cultural</a>
+            <a class="btn btn-primary btn-sm" href="register.html">Register for an Event</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3 class="footer-heading">Smart Campus Events</h3>
+          <p class="footer-desc">
+            Centralised campus events discovery and student registration platform developed for ITEC 220 - Web Technologies and Applications at Amity University Dubai.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Portal Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Campus Events</a></li>
+            <li><a href="register.html">Student Registration</a></li>
+            <li><a href="about.html">About the Portal</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Categories</h3>
+          <ul class="footer-links">
+            <li><a href="events.html?category=Tech%20%26%20AI">Tech &amp; AI</a></li>
+            <li><a href="events.html?category=Workshop">Workshops</a></li>
+            <li><a href="events.html?category=Competition">Competitions</a></li>
+            <li><a href="events.html?category=Cultural">Cultural &amp; Career</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Campus Desk</h3>
+          <ul class="footer-links">
+            <li>Dubai International Academic City</li>
+            <li>Student Affairs &amp; Events Office</li>
+            <li><a href="mailto:events@amitydubai.ae">events@amitydubai.ae</a></li>
+            <li>Sun - Thu: 9:00 AM - 5:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Smart Campus Events Portal &bull; Amity University Dubai</span>
+        <span>ITEC 220 Group Assignment</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
